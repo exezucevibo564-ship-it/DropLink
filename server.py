@@ -45,7 +45,7 @@ from telethon.errors import FloodWaitError
 
 # Configuration is intentionally hardcoded as requested.
 # Keep this source private: it contains bot and browser-session credentials.
-BOT_TOKEN = "9292658098:AAGXsaoFOIhY2eZrod_S8RiPQ1WFTKeu4g0"
+BOT_TOKEN = "9190866067:AAGZMQeTP488SGi1G0kH8DXnNANxRSr__n4"
 API_ID = 38149523
 API_HASH = "db90cbbbd596fab9f212bf8e741bbbac"
 
